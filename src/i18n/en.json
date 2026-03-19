@@ -1,0 +1,51 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "squad": "Squad",
+    "fixtures": "Fixtures & Results",
+    "tickets": "Tickets",
+    "news": "News",
+    "gallery": "Gallery",
+    "shop": "Shop",
+    "predictions": "Predict",
+    "live": "Live",
+    "membership": "Join",
+    "support": "Support",
+    "forum": "Forum",
+    "fans": "Fans"
+  },
+  "hero": {
+    "search": "Search FC Dynamo..."
+  },
+  "home": {
+    "standings": "Zone B Standings",
+    "fullTable": "Full Table",
+    "keyPlayers": "Key Players",
+    "fullSquad": "Full Squad",
+    "galleryHighlights": "Gallery Highlights",
+    "viewAll": "View All",
+    "moreThanClub": "More Than a Club",
+    "moreThanClubDesc": "Rooted in Kitui County. Building champions through youth development, community engagement, and the relentless pursuit of excellence.",
+    "communityFirst": "Community First",
+    "winningMentality": "Winning Mentality",
+    "youthDev": "Youth Development",
+    "learnMore": "Learn More About Us",
+    "fanForum": "Fan Forum Coming Soon!",
+    "fanForumDesc": "Interact with players, coaches, and fellow fans. Polls, comments, match predictions — the 12th man experience!",
+    "joinFamily": "Join the Dynamo Family",
+    "motm": "Man of the Match",
+    "vote": "Vote",
+    "voted": "Voted!",
+    "votes": "votes",
+    "pollClosed": "Poll Closed",
+    "socialFeed": "Social Feed"
+  },
+  "footer": {
+    "rights": "All rights reserved"
+  },
+  "lang": {
+    "en": "English",
+    "sw": "Kiswahili"
+  }
+}
